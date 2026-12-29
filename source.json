@@ -1,0 +1,31 @@
+{
+  "name": "Brazil · IMEA soy seeds prices",
+  "hosts": [
+    "api1.imea.com.br",
+    "portal.imea.com.br"
+  ],
+  "credentials": [
+    "IMEA_PASSWORD",
+    "IMEA_USERNAME"
+  ],
+  "steps": [
+    {
+      "name": "br_imea_soy_seeds_prices_direct",
+      "args": [],
+      "env": {},
+      "credentials": [
+        "IMEA_PASSWORD",
+        "IMEA_USERNAME"
+      ],
+      "outputs": {
+        "datasets": [
+          "BR_IMEA_SOY_SEEDS_PRICE_SERIES.csv",
+          "BR_IMEA_SOY_SEEDS_PRICE_SERIES_CLEAN_SEEDS.csv",
+          "BR_IMEA_SOY_SEEDS_PRICE_SERIES_CLEAN_TSI.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
